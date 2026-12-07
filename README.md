@@ -45,7 +45,7 @@ Projeto acadêmico desenvolvido em linguagem C, com foco na prática de lógica 
 
 Ambiente experimental utilizando Ollama e modelos locais de IA, explorando aplicações, interfaces e automação.
 
-### 🎯 Objetivo
+###  Objetivo
 
 Ampliar continuamente meus conhecimentos em Tecnologia da Informação, desenvolver projetos relevantes e transformar aprendizado em soluções práticas.
 
