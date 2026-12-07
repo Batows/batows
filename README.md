@@ -6,7 +6,7 @@ Sou estudante de Gestão da Tecnologia da Informação, interessado em explorar,
 
 Estou construindo minha trajetória na área de TI por meio de estudos, experimentação e desenvolvimento de projetos práticos.
 
-### 🚀 Áreas de interesse
+###  Áreas de interesse
 
 - Inteligência Artificial e IA Local
 - Desenvolvimento de Software
@@ -16,7 +16,7 @@ Estou construindo minha trajetória na área de TI por meio de estudos, experime
 - Gestão da Tecnologia da Informação
 - Infraestrutura e ferramentas de desenvolvimento
 
-### 🛠️ Tecnologias e ferramentas
+###  Tecnologias e ferramentas
 
 **Desenvolvimento**
 - Python
@@ -35,7 +35,7 @@ Estou construindo minha trajetória na área de TI por meio de estudos, experime
 - Node.js
 - NPM
 
-### 💻 Projetos em destaque
+###  Projetos em destaque
 
 **Batalha Naval em C**
 
