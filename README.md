@@ -1,7 +1,3 @@
-Olá! Eu sou Diego Porto 
-
-### Tecnologia, Desenvolvimento e Inteligência Artificial
-
 Sou estudante de Gestão da Tecnologia da Informação, interessado em explorar, desenvolver e aplicar soluções tecnológicas.
 
 Estou construindo minha trajetória na área de TI por meio de estudos, experimentação e desenvolvimento de projetos práticos.
