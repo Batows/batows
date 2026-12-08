@@ -1,4 +1,4 @@
-<!--# Olá! Eu sou Diego Porto 
+Olá! Eu sou Diego Porto 
 
 ### Tecnologia, Desenvolvimento e Inteligência Artificial
 
