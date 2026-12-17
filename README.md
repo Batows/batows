@@ -5,8 +5,6 @@ Estou construindo minha trajetória na área de TI por meio de estudos, experime
 ###  Áreas de interesse
 
 - Inteligência Artificial e IA Local
-- Desenvolvimento de Software
-- Python e Linguagem C
 - Automação e Agentes Inteligentes
 - Banco de Dados, SQL e Business Intelligence
 - Gestão da Tecnologia da Informação
